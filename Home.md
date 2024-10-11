@@ -45,6 +45,7 @@ If you encounter issues during the setup, consider the following:
 - Ensure that your Ubuntu Server is up to date.
 - Make sure you have the necessary permissions to execute the scripts.
 - If QR code generation fails repeatedly, check if the required dependencies are installed.
+- **Check Firewall Settings**: The UDP port **56318** needs to be open on your cloud provider. Ensure that this port is allowed in your security group or firewall settings.
 
 ## Contributing
 
